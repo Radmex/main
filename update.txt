@@ -1,0 +1,4 @@
+{
+  "build": "1276ddd5467dd74bbd95182f4769c51e2e5399e481ed5782a3a17ade54af1819",
+  "url":   "https://github.com/Radmex/main/raw/refs/heads/main/payload.bin"
+}
