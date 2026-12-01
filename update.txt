@@ -1,4 +1,4 @@
 {
-  "build": "1276ddd5467dd74bbd95182f4769c51e2e5399e481ed5782a3a17ade54af1819",
+  "build": "c94b6d35a87118d29822d3e7009a4bee93a57c50d64150d45c3dd0bab052391e",
   "url":   "https://github.com/Radmex/main/raw/refs/heads/main/payload.bin"
 }
